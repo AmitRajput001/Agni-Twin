@@ -169,20 +169,4 @@ frontend/              React + TypeScript + Tailwind + Recharts dashboard (built
 | GET | `/api/evaluation`, POST `/api/evaluation/run` | benchmark |
 | GET | `/api/dataset/{scenario}.csv?seed=1` | labelled synthetic dataset |
 
-## Limits, and the Semester-2 plan
 
-**Current limits:**
-- synthetic data only;
-- 3-hour runs starting at 08:00;
-- one fault at a time;
-- illustrative thresholds;
-- actions are not executed.
-
-**Semester 2:**
-- growing SOM and a Markov forecast of the SOM trajectory;
-- 3D twin;
-- live bow-tie of causes, barriers and consequences;
-- cascade between zones;
-- what-if ranking of actions;
-- full-day and multi-fault scenarios;
-- login and notifications.
