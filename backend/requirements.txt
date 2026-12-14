@@ -1,0 +1,5 @@
+fastapi>=0.110,<0.116
+uvicorn>=0.27
+numpy>=1.26
+minisom>=2.3.2
+pydantic>=2

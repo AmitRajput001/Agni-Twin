@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply text-[14px] leading-relaxed; }
+  h1 { @apply text-2xl font-bold tracking-tight text-stone-900; }
+  h2 { @apply text-[15px] font-semibold text-stone-900; }
+  a { @apply text-agni-600 hover:text-agni-700; }
+}
+
+@layer components {
+  .panel { @apply rounded-2xl border border-line bg-white shadow-soft; }
+  .panel-pad { @apply p-5; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-stone-500; }
+  .muted { @apply text-stone-500; }
+  .pill { @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-line bg-white px-4 py-1.5 text-sm font-medium text-stone-700 transition hover:border-stone-400 disabled:opacity-50; }
+  .btn-fire { @apply border-agni-500 bg-agni-500 text-white hover:border-agni-600 hover:bg-agni-600; }
+  .seg { @apply inline-flex rounded-full bg-stone-100 p-1; }
+  .seg button { @apply rounded-full px-3 py-1 text-xs font-semibold text-stone-500 transition; }
+  .seg button.on { @apply bg-white text-stone-900 shadow-sm; }
+  .tbl { @apply w-full border-collapse text-sm; }
+  .tbl th { @apply border-b border-line px-3 py-2 text-left text-[11px] font-semibold uppercase tracking-wide text-stone-500; }
+  .tbl td { @apply border-b border-stone-100 px-3 py-2.5 align-middle; }
+  .num { @apply text-right tabular-nums; }
+  .tbl th.num { @apply text-right; }
+}
+
+input[type=range].scrub { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 999px; background: #e7e5e4; outline: none; }
+input[type=range].scrub::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #f26b1d; border: 3px solid white; box-shadow: 0 1px 4px rgba(0,0,0,.3); cursor: pointer; }
+input[type=range].scrub::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: #f26b1d; border: 3px solid white; cursor: pointer; }
+@keyframes ping-soft { 0% { transform: scale(1); opacity: .7 } 100% { transform: scale(2.2); opacity: 0 } }
+.ping-soft { animation: ping-soft 1.6s ease-out infinite; transform-origin: center; transform-box: fill-box; }
